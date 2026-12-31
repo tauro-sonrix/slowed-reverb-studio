@@ -13,6 +13,16 @@ Turn songs into slowed and reverb versions on Windows. Written in Rust, with its
 - Exports MP3 (up to 320 kbit/s) and WAV (16 or 24 bit), one song or the whole list
 - 12 languages: German, English, Russian, Ukrainian, Polish, Spanish, Portuguese, French, Italian, Turkish, Japanese, Chinese
 
+## Screenshots
+
+| Nightcore, faster than the original | Several songs, exported in one go |
+| --- | --- |
+| ![Nightcore preset](docs/nightcore.png) | ![Song list](docs/song-list.png) |
+
+The dashed line marks the original length. The echoes behind the waveform show the reverb.
+
+![Installer](docs/installer.png)
+
 ## Build on Windows
 
 Install Rust, the Visual Studio C++ build tools, CMake and Python, then run:
