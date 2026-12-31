@@ -2,7 +2,11 @@
 
 Turn songs into slowed and reverb versions on Windows. Written in Rust, with its own installer.
 
+**[Download for Windows](https://github.com/tauro-sonrix/slowed-reverb-studio/releases/latest/download/SlowedReverbStudio-Setup.exe)**
+
 ![Slowed Reverb Studio](docs/screenshot.png)
+
+The installer isn't signed, so Windows SmartScreen may show a warning. Choose "More info", then "Run anyway".
 
 ## Features
 
